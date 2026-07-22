@@ -1,0 +1,188 @@
+test,phi_desc,law_name,shift_c,H_Phi_X,H_Phi_Xc,R_cash,pass_fail
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.3, p=0.5)","Two-point{0.5:0.4,2.0:0.6}",0.5,0.9386281588448016,1.4386281588447665,3.5083047578154947e-14,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.3, p=0.5)","Two-point{0.5:0.4,2.0:0.6}",1.0,0.9386281588448016,1.9386281588447767,2.4868995751603507e-14,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.3, p=0.5)","Two-point{0.5:0.4,2.0:0.6}",2.0,0.9386281588448016,2.9386281588447654,3.6193270602780103e-14,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.3, p=1.0)","Two-point{0.5:0.4,2.0:0.6}",0.5,1.0869565217391304,1.58695652173913,4.440892098500626e-16,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.3, p=1.0)","Two-point{0.5:0.4,2.0:0.6}",1.0,1.0869565217391304,2.0869565217400514,9.210410212290299e-13,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.3, p=1.0)","Two-point{0.5:0.4,2.0:0.6}",2.0,1.0869565217391304,3.0869565217395887,4.583000645652646e-13,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.3, p=2.0)","Two-point{0.5:0.4,2.0:0.6}",0.5,1.1674916480966055,1.6674916480965478,5.773159728050814e-14,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.3, p=2.0)","Two-point{0.5:0.4,2.0:0.6}",1.0,1.1674916480966055,2.167491648096547,5.839773109528323e-14,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.3, p=2.0)","Two-point{0.5:0.4,2.0:0.6}",2.0,1.1674916480966055,3.167491648096547,5.839773109528323e-14,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.5, p=0.5)","Two-point{0.5:0.4,2.0:0.6}",0.5,1.5384615384615374,2.03846153846154,2.6645352591003757e-15,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.5, p=0.5)","Two-point{0.5:0.4,2.0:0.6}",1.0,1.5384615384615374,2.5384615384618816,3.4416913763379853e-13,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.5, p=0.5)","Two-point{0.5:0.4,2.0:0.6}",2.0,1.5384615384615374,3.5384615384615374,0.0,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.5, p=1.0)","Two-point{0.5:0.4,2.0:0.6}",0.5,1.3999999999999997,1.9000000000000006,8.881784197001252e-16,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.5, p=1.0)","Two-point{0.5:0.4,2.0:0.6}",1.0,1.3999999999999997,2.4000000000000004,6.661338147750939e-16,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.5, p=1.0)","Two-point{0.5:0.4,2.0:0.6}",2.0,1.3999999999999997,3.400000000000166,1.6608936448392342e-13,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.5, p=2.0)","Two-point{0.5:0.4,2.0:0.6}",0.5,1.325765385825233,1.8257653858252332,2.220446049250313e-16,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.5, p=2.0)","Two-point{0.5:0.4,2.0:0.6}",1.0,1.325765385825233,2.3257653858255978,3.6481928589182644e-13,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.5, p=2.0)","Two-point{0.5:0.4,2.0:0.6}",2.0,1.325765385825233,3.3257653858252336,8.881784197001252e-16,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.7, p=0.5)","Two-point{0.5:0.4,2.0:0.6}",0.5,1.8867924528306421,2.3867924528307713,1.2922996006636822e-13,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.7, p=0.5)","Two-point{0.5:0.4,2.0:0.6}",1.0,1.8867924528306421,2.886792452830189,4.5297099404706387e-13,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.7, p=0.5)","Two-point{0.5:0.4,2.0:0.6}",2.0,1.8867924528306421,3.8867924528306164,2.5757174171303632e-14,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.7, p=1.0)","Two-point{0.5:0.4,2.0:0.6}",0.5,1.6666666666666674,2.1666666666666665,8.881784197001252e-16,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.7, p=1.0)","Two-point{0.5:0.4,2.0:0.6}",1.0,1.6666666666666674,2.6666666666666705,3.1086244689504383e-15,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.7, p=1.0)","Two-point{0.5:0.4,2.0:0.6}",2.0,1.6666666666666674,3.6666666666667713,1.0391687510491465e-13,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.7, p=2.0)","Two-point{0.5:0.4,2.0:0.6}",0.5,1.4775027839678176,1.9775027839678179,2.220446049250313e-16,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.7, p=2.0)","Two-point{0.5:0.4,2.0:0.6}",1.0,1.4775027839678176,2.477502783967818,4.440892098500626e-16,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.7, p=2.0)","Two-point{0.5:0.4,2.0:0.6}",2.0,1.4775027839678176,3.4775027839678154,2.220446049250313e-15,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.3, p=0.5)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",0.5,1.000034494366916,1.50003449436699,7.416289804496046e-14,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.3, p=0.5)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",1.0,1.000034494366916,2.0000344943670343,1.1834977442504169e-13,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.3, p=0.5)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",2.0,1.000034494366916,3.000034494367318,4.0234482412415673e-13,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.3, p=1.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",0.5,1.1172413793103448,1.617241379310345,2.220446049250313e-16,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.3, p=1.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",1.0,1.1172413793103448,2.1172413793105376,1.9273471707492718e-13,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.3, p=1.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",2.0,1.1172413793103448,3.1172413793107916,4.46753745109163e-13,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.3, p=2.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",0.5,1.3694998863119607,1.8694998863119539,6.8833827526759706e-15,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.3, p=2.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",1.0,1.3694998863119607,2.36949988631196,6.661338147750939e-16,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.3, p=2.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",2.0,1.3694998863119607,3.3694998863119534,7.327471962526033e-15,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.5, p=0.5)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",0.5,1.1733096932104667,1.6733096932102034,2.6334490144108713e-13,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.5, p=0.5)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",1.0,1.1733096932104667,2.173309693210185,2.8177460364986473e-13,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.5, p=0.5)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",2.0,1.1733096932104667,3.173309693211125,6.581402089977928e-13,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.5, p=1.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",0.5,1.4400000000003454,1.9400000000001483,1.971756091734278e-13,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.5, p=1.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",1.0,1.4400000000003454,2.4400000000000004,3.4505731605349865e-13,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.5, p=1.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",2.0,1.4400000000003454,3.4400000000000452,3.0020430585864233e-13,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.5, p=2.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",0.5,1.60798724079713,2.1079872407968905,2.395861287141088e-13,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.5, p=2.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",1.0,1.60798724079713,2.6079872407974074,2.773337115513641e-13,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.5, p=2.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",2.0,1.60798724079713,3.6079872407969527,1.7741363933510002e-13,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.7, p=0.5)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",0.5,1.8985999551733301,2.39859995517333,0.0,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.7, p=0.5)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",1.0,1.8985999551733301,2.898599955173507,1.7674750552032492e-13,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.7, p=0.5)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",2.0,1.8985999551733301,3.898599955173655,3.2507330161024584e-13,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.7, p=1.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",0.5,1.8857142857142861,2.3857142857142852,8.881784197001252e-16,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.7, p=1.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",1.0,1.8857142857142861,2.885714285714344,5.773159728050814e-14,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.7, p=1.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",2.0,1.8857142857142861,3.8857142857145397,2.5357493882438575e-13,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.7, p=2.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",0.5,1.8564102564102563,2.356410256410256,2.220446049250313e-16,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.7, p=2.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",1.0,1.8564102564102563,2.85641025641035,9.392486788328824e-14,PASS
+L^{p+1} Cash-Additivity,"phi_lp(alpha=0.7, p=2.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",2.0,1.8564102564102563,3.856410256410501,2.4513724383723456e-13,PASS
+Quantile Cash-Additivity,phi_quantile(alpha=0.3),Two-pt,0.5,0.5000000000004743,1.000000000000858,3.836930773104541e-13,PASS
+Quantile Cash-Additivity,phi_quantile(alpha=0.3),Two-pt,1.0,0.5000000000004743,1.5000000000004778,3.552713678800501e-15,PASS
+Quantile Cash-Additivity,phi_quantile(alpha=0.3),Two-pt,2.0,0.5000000000004743,2.5000000000000964,3.779199175824033e-13,PASS
+Quantile Cash-Additivity,phi_quantile(alpha=0.5),Two-pt,0.5,2.000000000000091,2.5000000000004308,3.397282455352979e-13,PASS
+Quantile Cash-Additivity,phi_quantile(alpha=0.5),Two-pt,1.0,2.000000000000091,3.000000000000318,2.26929586233382e-13,PASS
+Quantile Cash-Additivity,phi_quantile(alpha=0.5),Two-pt,2.0,2.000000000000091,4.0000000000000915,4.440892098500626e-16,PASS
+Quantile Cash-Additivity,phi_quantile(alpha=0.7),Two-pt,0.5,2.000000000000091,2.5000000000000315,5.950795411990839e-14,PASS
+Quantile Cash-Additivity,phi_quantile(alpha=0.7),Two-pt,1.0,2.000000000000091,3.0000000000015183,1.4273027204581012e-12,PASS
+Quantile Cash-Additivity,phi_quantile(alpha=0.7),Two-pt,2.0,2.000000000000091,4.0000000000000915,4.440892098500626e-16,PASS
+Quantile Cash-Additivity,phi_quantile(alpha=0.3),Three-pt,0.5,1.0000000000000906,1.500000000000318,2.2737367544323206e-13,PASS
+Quantile Cash-Additivity,phi_quantile(alpha=0.3),Three-pt,1.0,1.0000000000000906,2.000000000000091,4.440892098500626e-16,PASS
+Quantile Cash-Additivity,phi_quantile(alpha=0.3),Three-pt,2.0,1.0000000000000906,3.000000000000318,2.2737367544323206e-13,PASS
+Quantile Cash-Additivity,phi_quantile(alpha=0.5),Three-pt,0.5,1.0000000000011176,1.5000000000008575,2.6001423236721166e-13,PASS
+Quantile Cash-Additivity,phi_quantile(alpha=0.5),Three-pt,1.0,1.0000000000011176,2.0000000000006444,4.731770530952417e-13,PASS
+Quantile Cash-Additivity,phi_quantile(alpha=0.5),Three-pt,2.0,1.0000000000011176,3.0000000000023332,1.2159162565694714e-12,PASS
+Quantile Cash-Additivity,phi_quantile(alpha=0.7),Three-pt,0.5,1.0000000000000906,1.500000000000318,2.2737367544323206e-13,PASS
+Quantile Cash-Additivity,phi_quantile(alpha=0.7),Three-pt,1.0,1.0000000000000906,2.000000000000091,4.440892098500626e-16,PASS
+Quantile Cash-Additivity,phi_quantile(alpha=0.7),Three-pt,2.0,1.0000000000000906,3.000000000000318,2.2737367544323206e-13,PASS
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.4, p=2.0, q=0.5)","Two-point{0.5:0.4,2.0:0.6}",1.0,1.0777761709650204,1.8206105443586802,0.25716562660634024,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.4, p=2.0, q=0.5)","Two-point{0.5:0.4,2.0:0.6}",2.0,1.0777761709650204,2.6666666666666665,0.4111095042983539,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.4, p=0.5, q=2.0)","Two-point{0.5:0.4,2.0:0.6}",1.0,1.6260418673969537,2.85511228802835,0.2290704206313965,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.4, p=0.5, q=2.0)","Two-point{0.5:0.4,2.0:0.6}",2.0,1.6260418673969537,3.9309720833256057,0.304930215928652,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.4, p=3.0, q=1.0)","Two-point{0.5:0.4,2.0:0.6}",1.0,1.1006048312454997,1.8870838087177702,0.21352102252772953,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.4, p=3.0, q=1.0)","Two-point{0.5:0.4,2.0:0.6}",2.0,1.1006048312454997,2.7545840572611735,0.3460207739843262,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.4, p=1.0, q=3.0)","Two-point{0.5:0.4,2.0:0.6}",1.0,1.531830166574786,2.7442253114378765,0.21239514486309052,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.4, p=1.0, q=3.0)","Two-point{0.5:0.4,2.0:0.6}",2.0,1.531830166574786,3.8375201052131978,0.30568993863841154,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.6, p=2.0, q=0.5)","Two-point{0.5:0.4,2.0:0.6}",1.0,1.2598397847117486,2.0314415114468445,0.22839827326490414,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.6, p=2.0, q=0.5)","Two-point{0.5:0.4,2.0:0.6}",2.0,1.2598397847117486,2.8620680915192684,0.3977716931924802,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.6, p=0.5, q=2.0)","Two-point{0.5:0.4,2.0:0.6}",1.0,1.890682187202868,2.965087824194193,0.07440563699132485,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.6, p=0.5, q=2.0)","Two-point{0.5:0.4,2.0:0.6}",2.0,1.890682187202868,3.984825692794094,0.09414350559122564,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.6, p=3.0, q=1.0)","Two-point{0.5:0.4,2.0:0.6}",1.0,1.2194687896306333,2.0196742092272775,0.19979458040335585,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.6, p=3.0, q=1.0)","Two-point{0.5:0.4,2.0:0.6}",2.0,1.2194687896306333,2.8804863398922325,0.33898244973840086,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.6, p=1.0, q=3.0)","Two-point{0.5:0.4,2.0:0.6}",1.0,1.72532014177585,2.8627534440576596,0.13743330228180972,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.6, p=1.0, q=3.0)","Two-point{0.5:0.4,2.0:0.6}",2.0,1.72532014177585,3.9175143028421093,0.19219416106625964,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.8, p=2.0, q=0.5)","Two-point{0.5:0.4,2.0:0.6}",1.0,1.462309341840335,2.2855623368576903,0.17674700498264473,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.8, p=2.0, q=0.5)","Two-point{0.5:0.4,2.0:0.6}",2.0,1.462309341840335,3.139141465920285,0.32316787592005003,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.8, p=0.5, q=2.0)","Two-point{0.5:0.4,2.0:0.6}",1.0,1.9827742620291966,2.994836396977819,0.012062134948622294,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.8, p=0.5, q=2.0)","Two-point{0.5:0.4,2.0:0.6}",2.0,1.9827742620291966,3.9978119382775903,0.015037676248393694,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.8, p=3.0, q=1.0)","Two-point{0.5:0.4,2.0:0.6}",1.0,1.3584627377733582,2.1838708215423925,0.1745919162309657,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.8, p=3.0, q=1.0)","Two-point{0.5:0.4,2.0:0.6}",2.0,1.3584627377733582,3.050964785769306,0.30749795200405217,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.8, p=1.0, q=3.0)","Two-point{0.5:0.4,2.0:0.6}",1.0,1.8765466646491467,2.94224270898383,0.06569604433468346,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.8, p=1.0, q=3.0)","Two-point{0.5:0.4,2.0:0.6}",2.0,1.8765466646491467,3.9665853314633828,0.09003866681423611,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.4, p=2.0, q=0.5)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",1.0,1.2398530469199618,2.0297775474898017,0.21007549943016013,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.4, p=2.0, q=0.5)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",2.0,1.2398530469199618,2.9308365856253342,0.30901646129462756,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.4, p=0.5, q=2.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",1.0,1.4815675153391619,2.9341484800741044,0.4525809647349426,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.4, p=0.5, q=2.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",2.0,1.4815675153391619,4.208148691684645,0.7265811763454835,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.4, p=3.0, q=1.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",1.0,1.3895273185482642,2.15642007021402,0.233107248334244,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.4, p=3.0, q=1.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",2.0,1.3895273185482642,3.016473952412286,0.3730533661359783,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.4, p=1.0, q=3.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",1.0,1.6421882430371608,3.0321161255228093,0.38992788248564847,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.4, p=1.0, q=3.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",2.0,1.6421882430371608,4.251357664420743,0.6091694213835819,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.6, p=2.0, q=0.5)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",1.0,1.482657420247481,2.216130590876999,0.2665268293704819,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.6, p=2.0, q=0.5)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",2.0,1.482657420247481,3.065327864072648,0.4173295561748329,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.6, p=0.5, q=2.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",1.0,2.0829371365094547,3.471897144218711,0.3889600077092563,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.6, p=0.5, q=2.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",2.0,2.0829371365094547,4.66899341289947,0.586056276390015,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.6, p=3.0, q=1.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",1.0,1.5600555166100323,2.327139438129781,0.2329160784802511,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.6, p=3.0, q=1.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",2.0,1.5600555166100323,3.16655883037578,0.3934966862342524,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.6, p=1.0, q=3.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",1.0,2.037196126358698,3.3574880837542365,0.3202919573955385,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.6, p=1.0, q=3.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",2.0,2.037196126358698,4.531384261730953,0.4941881353722555,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.8, p=2.0, q=0.5)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",1.0,1.8071942907563714,2.5600593933611036,0.24713489739526784,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.8, p=2.0, q=0.5)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",2.0,1.8071942907563714,3.3662655933937335,0.44092869736263784,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.8, p=0.5, q=2.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",1.0,2.7355746129453777,3.878210752546118,0.14263613960074029,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.8, p=0.5, q=2.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",2.0,2.7355746129453777,4.9344914757353555,0.19891686278997778,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.8, p=3.0, q=1.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",1.0,1.7742679690241583,2.5576879211240295,0.21658004790012875,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.8, p=3.0, q=1.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",2.0,1.7742679690241583,3.3915685196634593,0.382699449360699,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.8, p=1.0, q=3.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",1.0,2.46546362899608,3.669578486619166,0.204114857623086,VIOLATION
+"L^{p,q} Cash-Additivity Violation","phi_lpq(alpha=0.8, p=1.0, q=3.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",2.0,2.46546362899608,4.773362803712655,0.30789917471657535,VIOLATION
+Collapse p=1 to Expectile,"phi_lp(alpha=0.3, p=1) vs phi_expectile","Two-point{0.5:0.4,2.0:0.6}",,1.0869565217391304,1.0869565217391304,0.0,PASS
+Collapse p=1 to Expectile (direct),"phi_lp(alpha=0.3, p=1) vs compute_expectile","Two-point{0.5:0.4,2.0:0.6}",,1.0869565217391304,1.0869565217391304,0.0,PASS
+Collapse p=1 to Expectile,"phi_lp(alpha=0.5, p=1) vs phi_expectile","Two-point{0.5:0.4,2.0:0.6}",,1.3999999999999997,1.3999999999999997,0.0,PASS
+Collapse p=1 to Expectile (direct),"phi_lp(alpha=0.5, p=1) vs compute_expectile","Two-point{0.5:0.4,2.0:0.6}",,1.3999999999999997,1.4,2.220446049250313e-16,PASS
+Collapse p=1 to Expectile,"phi_lp(alpha=0.7, p=1) vs phi_expectile","Two-point{0.5:0.4,2.0:0.6}",,1.6666666666666674,1.6666666666666674,0.0,PASS
+Collapse p=1 to Expectile (direct),"phi_lp(alpha=0.7, p=1) vs compute_expectile","Two-point{0.5:0.4,2.0:0.6}",,1.6666666666666674,1.6666666666666665,8.881784197001252e-16,PASS
+Collapse p=1 to Expectile,"phi_lp(alpha=0.9, p=1) vs phi_expectile","Two-point{0.5:0.4,2.0:0.6}",,1.8965517241381349,1.8965517241381349,0.0,PASS
+Collapse p=1 to Expectile (direct),"phi_lp(alpha=0.9, p=1) vs compute_expectile","Two-point{0.5:0.4,2.0:0.6}",,1.8965517241381349,1.896551724137931,2.0383694732117874e-13,PASS
+Collapse p=1 to Expectile,"phi_lp(alpha=0.3, p=1) vs phi_expectile","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",,1.1172413793103448,1.1172413793103448,0.0,PASS
+Collapse p=1 to Expectile (direct),"phi_lp(alpha=0.3, p=1) vs compute_expectile","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",,1.1172413793103448,1.1172413793103448,0.0,PASS
+Collapse p=1 to Expectile,"phi_lp(alpha=0.5, p=1) vs phi_expectile","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",,1.4400000000003454,1.4400000000003454,0.0,PASS
+Collapse p=1 to Expectile (direct),"phi_lp(alpha=0.5, p=1) vs compute_expectile","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",,1.4400000000003454,1.44,3.455014052633487e-13,PASS
+Collapse p=1 to Expectile,"phi_lp(alpha=0.7, p=1) vs phi_expectile","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",,1.8857142857142861,1.8857142857142861,0.0,PASS
+Collapse p=1 to Expectile (direct),"phi_lp(alpha=0.7, p=1) vs compute_expectile","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",,1.8857142857142861,1.8857142857148068,5.206945985491984e-13,PASS
+Collapse p=1 to Expectile,"phi_lp(alpha=0.9, p=1) vs phi_expectile","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",,2.541176470588422,2.541176470588422,0.0,PASS
+Collapse p=1 to Expectile (direct),"phi_lp(alpha=0.9, p=1) vs compute_expectile","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",,2.541176470588422,2.5411764705882787,1.4344081478157023e-13,PASS
+Collapse p=1 to Expectile,"phi_lp(alpha=0.3, p=1) vs phi_expectile","Uniform[0,3]",,1.1869317712169436,1.1869317712169436,0.0,PASS
+Collapse p=1 to Expectile (direct),"phi_lp(alpha=0.3, p=1) vs compute_expectile","Uniform[0,3]",,1.1869317712169436,1.1869317712566767,3.973310569449495e-11,PASS
+Collapse p=1 to Expectile,"phi_lp(alpha=0.5, p=1) vs phi_expectile","Uniform[0,3]",,1.5,1.5,0.0,PASS
+Collapse p=1 to Expectile (direct),"phi_lp(alpha=0.5, p=1) vs compute_expectile","Uniform[0,3]",,1.5,1.5,0.0,PASS
+Collapse p=1 to Expectile,"phi_lp(alpha=0.7, p=1) vs phi_expectile","Uniform[0,3]",,1.813068228783168,1.813068228783168,0.0,PASS
+Collapse p=1 to Expectile (direct),"phi_lp(alpha=0.7, p=1) vs compute_expectile","Uniform[0,3]",,1.813068228783168,1.813068228743323,3.984501617537717e-11,PASS
+Collapse p=1 to Expectile,"phi_lp(alpha=0.9, p=1) vs phi_expectile","Uniform[0,3]",,2.2499999999999987,2.2499999999999987,0.0,PASS
+Collapse p=1 to Expectile (direct),"phi_lp(alpha=0.9, p=1) vs compute_expectile","Uniform[0,3]",,2.2499999999999987,2.25,1.3322676295501878e-15,PASS
+Collapse p=1 to Expectile,"phi_lp(alpha=0.3, p=1) vs phi_expectile","Beta(2,3)x3",,0.995194087237095,0.995194087237095,0.0,PASS
+Collapse p=1 to Expectile (direct),"phi_lp(alpha=0.3, p=1) vs compute_expectile","Beta(2,3)x3",,0.995194087237095,0.9951940869977128,2.3938218074448514e-10,PASS
+Collapse p=1 to Expectile,"phi_lp(alpha=0.5, p=1) vs phi_expectile","Beta(2,3)x3",,1.2000000000000004,1.2000000000000004,0.0,PASS
+Collapse p=1 to Expectile (direct),"phi_lp(alpha=0.5, p=1) vs compute_expectile","Beta(2,3)x3",,1.2000000000000004,1.2,4.440892098500626e-16,PASS
+Collapse p=1 to Expectile,"phi_lp(alpha=0.7, p=1) vs phi_expectile","Beta(2,3)x3",,1.4135557362475804,1.4135557362475804,0.0,PASS
+Collapse p=1 to Expectile (direct),"phi_lp(alpha=0.7, p=1) vs compute_expectile","Beta(2,3)x3",,1.4135557362475804,1.4135557362286575,1.8922863276316093e-11,PASS
+Collapse p=1 to Expectile,"phi_lp(alpha=0.9, p=1) vs phi_expectile","Beta(2,3)x3",,1.7471244251505578,1.7471244251505578,0.0,PASS
+Collapse p=1 to Expectile (direct),"phi_lp(alpha=0.9, p=1) vs compute_expectile","Beta(2,3)x3",,1.7471244251505578,1.747124425173607,2.3049340214242875e-11,PASS
+"L^{p,q} Subadditivity","phi_lpq(alpha=0.6, p=1.0, q=1.0), expect=subadditive",Two-pt X + Two-pt Y (indep),,1.5384615384615385,2.681818181818181,-0.06775446775446836,PASS
+"L^{p,q} Subadditivity","phi_lpq(alpha=0.7, p=1.0, q=1.0), expect=subadditive",Two-pt X + Two-pt Y (indep),,1.6666666666666674,2.865384615384685,-0.09955791335094766,PASS
+"L^{p,q} Subadditivity","phi_lpq(alpha=0.7, p=2.0, q=2.0), expect=uncertain",Two-pt X + Two-pt Y (indep),,1.4775027839678176,2.686668356141674,0.09916557217360733,diff=9.9166e-02
+"L^{p,q} Subadditivity","phi_lpq(alpha=0.7, p=0.5, q=0.5), expect=uncertain",Two-pt X + Two-pt Y (indep),,1.8867924528306421,3.0703577435633047,-0.2740092459316745,diff=-2.7401e-01
+"L^{p,q} Subadditivity","phi_lpq(alpha=0.7, p=2.0, q=0.5), expect=uncertain",Two-pt X + Two-pt Y (indep),,1.354661472283784,2.328768911376588,-0.09208053515689896,diff=-9.2081e-02
+"L^{p,q} Subadditivity","phi_lpq(alpha=0.7, p=0.5, q=2.0), expect=uncertain",Two-pt X + Two-pt Y (indep),,1.9512585314791817,3.422692355525778,-0.0008672736387334012,diff=-8.6727e-04
+"L^{p,q} Subadditivity","phi_lpq(alpha=0.6, p=3.0, q=1.0), expect=uncertain",Two-pt X + Two-pt Y (indep),,1.2194687896306333,2.234295760940884,0.08184006664595112,diff=8.1840e-02
+"L^{p,q} Subadditivity","phi_lpq(alpha=0.8, p=0.3, q=1.0), expect=uncertain",Two-pt X + Two-pt Y (indep),,1.9980508925400917,3.490883711020206,-0.006623634009974122,diff=-6.6236e-03
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.3, p=0.5)","Two-point{0.5:0.4,2.0:0.6}",,0.9386281588448016,0.9386281588447885,1.3100631690576847e-14,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.3, p=1.0)","Two-point{0.5:0.4,2.0:0.6}",,1.0869565217391304,1.0869565217391304,0.0,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.3, p=2.0)","Two-point{0.5:0.4,2.0:0.6}",,1.1674916480966055,1.1674916480965472,5.839773109528323e-14,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.5, p=0.5)","Two-point{0.5:0.4,2.0:0.6}",,1.5384615384615374,1.5384615384615234,1.3988810110276972e-14,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.5, p=1.0)","Two-point{0.5:0.4,2.0:0.6}",,1.3999999999999997,1.4,2.220446049250313e-16,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.5, p=2.0)","Two-point{0.5:0.4,2.0:0.6}",,1.325765385825233,1.3257653858252327,2.220446049250313e-16,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.7, p=0.5)","Two-point{0.5:0.4,2.0:0.6}",,1.8867924528306421,1.8867924528301567,4.853895063661184e-13,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.7, p=1.0)","Two-point{0.5:0.4,2.0:0.6}",,1.6666666666666674,1.6666666666666665,8.881784197001252e-16,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.7, p=2.0)","Two-point{0.5:0.4,2.0:0.6}",,1.4775027839678176,1.4775027839678765,5.88418203051333e-14,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.3, p=0.5)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",,1.000034494366916,1.0000344943669077,8.215650382226158e-15,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.3, p=1.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",,1.1172413793103448,1.1172413793103448,0.0,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.3, p=2.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",,1.3694998863119607,1.3694998863122765,3.157474282033945e-13,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.5, p=0.5)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",,1.1733096932104667,1.173309693210185,2.8177460364986473e-13,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.5, p=1.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",,1.4400000000003454,1.44,3.455014052633487e-13,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.5, p=2.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",,1.60798724079713,1.6079872407968905,2.395861287141088e-13,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.7, p=0.5)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",,1.8985999551733301,1.898599955173358,2.7755575615628914e-14,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.7, p=1.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",,1.8857142857142861,1.8857142857148068,5.206945985491984e-13,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.7, p=2.0)","Three-point{0.2:0.2,1.0:0.5,3.0:0.3}",,1.8564102564102563,1.8564102564105394,2.831068712794149e-13,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.3, p=0.5)","Uniform[0,3]",,1.0872674581842687,1.0872674575405625,6.437061994546411e-10,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.3, p=1.0)","Uniform[0,3]",,1.1869317712169436,1.1869317712566767,3.973310569449495e-11,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.3, p=2.0)","Uniform[0,3]",,1.2895724640023052,1.289572464002021,2.8421709430404007e-13,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.5, p=0.5)","Uniform[0,3]",,1.5000000000000009,1.5,8.881784197001252e-16,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.5, p=1.0)","Uniform[0,3]",,1.5,1.5,0.0,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.5, p=2.0)","Uniform[0,3]",,1.5000000000000002,1.5,2.220446049250313e-16,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.7, p=0.5)","Uniform[0,3]",,1.9127325418266303,1.9127325424594377,6.328073620665009e-10,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.7, p=1.0)","Uniform[0,3]",,1.813068228783168,1.813068228743323,3.984501617537717e-11,PASS
+L^{p+1} vs Direct lp-quantile,"phi_lp(alpha=0.7, p=2.0)","Uniform[0,3]",,1.7104275359976941,1.710427535997979,2.8488322811881517e-13,PASS

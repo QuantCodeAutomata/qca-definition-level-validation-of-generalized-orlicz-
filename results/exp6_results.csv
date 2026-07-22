@@ -1,0 +1,54 @@
+test_name,phi_name,law,value,expected,residual,pass_fail
+CxLS,expectile(alpha=0.7),law_A vs law_B,1.66666667,1.66666667,0.0,PASS
+CxLS,expectile(alpha=0.7),law_A vs law_B,1.66666667,1.66666667,0.0,PASS
+CxLS,expectile(alpha=0.7),law_A vs law_B,1.66666667,1.66666667,0.0,PASS
+CxLS,expectile(alpha=0.7),law_A vs law_C,1.66666667,1.66666667,0.0,PASS
+CxLS,expectile(alpha=0.7),law_A vs law_C,1.66666667,1.66666667,0.0,PASS
+CxLS,expectile(alpha=0.7),law_A vs law_C,1.66666667,1.66666667,0.0,PASS
+CxLS,expectile(alpha=0.5),law_A vs law_B,1.4,1.4,0.0,PASS
+CxLS,expectile(alpha=0.5),law_A vs law_B,1.4,1.4,0.0,PASS
+CxLS,expectile(alpha=0.5),law_A vs law_B,1.4,1.4,0.0,PASS
+CxLS,expectile(alpha=0.5),law_A vs law_C,1.4,1.4,0.0,PASS
+CxLS,expectile(alpha=0.5),law_A vs law_C,1.4,1.4,0.0,PASS
+CxLS,expectile(alpha=0.5),law_A vs law_C,1.4,1.4,0.0,PASS
+CxLS,"L^{p+1}(a=0.5,p=1)",law_A vs law_B,1.4,1.4,0.0,PASS
+CxLS,"L^{p+1}(a=0.5,p=1)",law_A vs law_B,1.4,1.4,0.0,PASS
+CxLS,"L^{p+1}(a=0.5,p=1)",law_A vs law_B,1.4,1.4,0.0,PASS
+CxLS,"L^{p+1}(a=0.5,p=1)",law_A vs law_C,1.4,1.4,0.0,PASS
+CxLS,"L^{p+1}(a=0.5,p=1)",law_A vs law_C,1.4,1.4,0.0,PASS
+CxLS,"L^{p+1}(a=0.5,p=1)",law_A vs law_C,1.4,1.4,0.0,PASS
+CxLS,"L^{p+1}(a=0.5,p=2)",law_A vs law_B,1.32576539,1.32576539,0.0,PASS
+CxLS,"L^{p+1}(a=0.5,p=2)",law_A vs law_B,1.32576539,1.32576539,0.0,PASS
+CxLS,"L^{p+1}(a=0.5,p=2)",law_A vs law_B,1.32576539,1.32576539,0.0,PASS
+CxLS,"L^{p+1}(a=0.5,p=2)",law_A vs law_C,1.32576539,1.32576539,0.0,PASS
+CxLS,"L^{p+1}(a=0.5,p=2)",law_A vs law_C,1.32576539,1.32576539,0.0,PASS
+CxLS,"L^{p+1}(a=0.5,p=2)",law_A vs law_C,1.32576539,1.32576539,0.0,PASS
+CxLS,"L^{p+1}(a=0.7,p=1)",law_A vs law_B,1.66666667,1.66666667,0.0,PASS
+CxLS,"L^{p+1}(a=0.7,p=1)",law_A vs law_B,1.66666667,1.66666667,0.0,PASS
+CxLS,"L^{p+1}(a=0.7,p=1)",law_A vs law_B,1.66666667,1.66666667,0.0,PASS
+CxLS,"L^{p+1}(a=0.7,p=1)",law_A vs law_C,1.66666667,1.66666667,0.0,PASS
+CxLS,"L^{p+1}(a=0.7,p=1)",law_A vs law_C,1.66666667,1.66666667,0.0,PASS
+CxLS,"L^{p+1}(a=0.7,p=1)",law_A vs law_C,1.66666667,1.66666667,0.0,PASS
+WeakLSC,expectile(alpha=0.7),"Uniform[0,2] approx sequences",1.21001353,>= 1.20871215,0.0013013793,PASS
+WeakLSC,expectile(alpha=0.5),"Uniform[0,2] approx sequences",1.0,>= 1.0,-0.0,PASS
+WeakLSC,"L^{p+1}(a=0.5,p=1)","Uniform[0,2] approx sequences",1.0,>= 1.0,-0.0,PASS
+WeakLSC,"L^{p+1}(a=0.5,p=2)","Uniform[0,2] approx sequences",1.0,>= 1.0,-0.0,PASS
+WeakLSC,"L^{p+1}(a=0.7,p=1)","Uniform[0,2] approx sequences",1.21001353,>= 1.20871215,0.0013013793,PASS
+ContinuityFromAbove,expectile(alpha=0.7),"TwoPoint(0.5,1.5) shifted by delta_n->0",1.10870065,1.10869565,5e-06,PASS
+ContinuityFromAbove,expectile(alpha=0.5),"TwoPoint(0.5,1.5) shifted by delta_n->0",0.900005,0.9,5e-06,PASS
+ContinuityFromAbove,"L^{p+1}(a=0.5,p=1)","TwoPoint(0.5,1.5) shifted by delta_n->0",0.900005,0.9,5e-06,PASS
+ContinuityFromAbove,"L^{p+1}(a=0.5,p=2)","TwoPoint(0.5,1.5) shifted by delta_n->0",0.94949474,0.94948974,5e-06,PASS
+ContinuityFromAbove,"L^{p+1}(a=0.7,p=1)","TwoPoint(0.5,1.5) shifted by delta_n->0",1.10870065,1.10869565,5e-06,PASS
+ExcludedRegime_BoundedTail,phi_bounded_tail(a=0.5),law_A,H=1.215250,failure or instability,N/A,PASS
+LogReflection,expectile(alpha=0.7),"X=(0.5,1.0,2.0) with probs(0.3,0.4,0.3)",1.39285714,1.39285714,0.0,PASS
+LogReflection,expectile(alpha=0.5),"X=(0.5,1.0,2.0) with probs(0.3,0.4,0.3)",1.15,1.15,0.0,PASS
+LogReflection,"L^{p+1}(a=0.5,p=1)","X=(0.5,1.0,2.0) with probs(0.3,0.4,0.3)",1.15,1.15,0.0,PASS
+LogReflection,"L^{p+1}(a=0.5,p=2)","X=(0.5,1.0,2.0) with probs(0.3,0.4,0.3)",1.22708173,1.22708173,0.0,PASS
+LogReflection,"L^{p+1}(a=0.7,p=1)","X=(0.5,1.0,2.0) with probs(0.3,0.4,0.3)",1.39285714,1.39285714,0.0,PASS
+Axiom_LawInvariance,expectile(0.6),"TwoPoint(0.5,1.5) vs permuted",1.19230769,1.19230769,0.0,PASS
+Axiom_Monotonicity,expectile(0.6),small vs large,0.6,<= 1.1,-0.5,PASS
+Axiom_PosHomogeneity(lam=0.5),expectile(0.6),"TwoPoint(0.5,1.5)",0.59615385,0.59615385,0.0,PASS
+Axiom_PosHomogeneity(lam=2.0),expectile(0.6),"TwoPoint(0.5,1.5)",2.38461538,2.38461538,0.0,PASS
+Axiom_Normalization(c=0.3),expectile(0.6),Constant(0.3),0.3,0.3,0.0,PASS
+Axiom_Normalization(c=1.0),expectile(0.6),Constant(1.0),1.0,1.0,0.0,PASS
+Axiom_Normalization(c=2.5),expectile(0.6),Constant(2.5),2.5,2.5,0.0,PASS
